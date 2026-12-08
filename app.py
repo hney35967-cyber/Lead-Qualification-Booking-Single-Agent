@@ -9,7 +9,7 @@ import streamlit as st
 from openai import OpenAI
 
 LEADS_FILE = Path("leads.json")
-DEFAULT_MODEL = os.getenv("OPENAI_MODEL", "openai/gpt-oss-120b")
+DEFAULT_MODEL = os.getenv("OPENAI_MODEL", "gpt-oss-120b")
 DEFAULT_BOOKING_URL = os.getenv("BOOKING_URL", "https://calendly.com/your-team/discovery-call")
 DEFAULT_BUSINESS_NAME = os.getenv("BUSINESS_NAME", "Apex Automation Studio")
 
